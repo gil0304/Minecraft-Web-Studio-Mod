@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mineweb_studio:block/mineweb_keyboard"
+    }
+  }
+}

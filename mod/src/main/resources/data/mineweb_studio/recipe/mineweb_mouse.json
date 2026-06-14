@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "W",
+    "B",
+    "R"
+  ],
+  "key": {
+    "W": "minecraft:white_wool",
+    "B": "minecraft:stone_button",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "mineweb_studio:mineweb_mouse",
+    "count": 1
+  }
+}

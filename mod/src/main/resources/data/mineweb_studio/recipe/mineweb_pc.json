@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IGI",
+    "RDR",
+    "ICI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:glass_pane",
+    "R": "minecraft:redstone",
+    "D": "minecraft:diamond",
+    "C": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "mineweb_studio:mineweb_pc",
+    "count": 1
+  }
+}

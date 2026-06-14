@@ -1,0 +1,21 @@
+{
+  "textures": {
+    "top": "mineweb_studio:block/mineweb_mouse_top",
+    "side": "mineweb_studio:block/mineweb_mouse_side",
+    "particle": "mineweb_studio:block/mineweb_mouse_side"
+  },
+  "elements": [
+    {
+      "from": [4, 0, 4],
+      "to": [12, 3, 13],
+      "faces": {
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "up": { "texture": "#top" },
+        "down": { "texture": "#side" }
+      }
+    }
+  ]
+}

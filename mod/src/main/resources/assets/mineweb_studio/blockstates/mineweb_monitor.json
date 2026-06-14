@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "mineweb_studio:block/mineweb_monitor" },
+    "facing=east": { "model": "mineweb_studio:block/mineweb_monitor", "y": 90 },
+    "facing=south": { "model": "mineweb_studio:block/mineweb_monitor", "y": 180 },
+    "facing=west": { "model": "mineweb_studio:block/mineweb_monitor", "y": 270 }
+  }
+}

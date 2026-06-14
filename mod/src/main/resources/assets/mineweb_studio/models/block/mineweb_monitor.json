@@ -1,0 +1,46 @@
+{
+  "textures": {
+    "front": "mineweb_studio:block/mineweb_monitor_front",
+    "back": "mineweb_studio:block/mineweb_monitor_back",
+    "side": "mineweb_studio:block/mineweb_monitor_side",
+    "particle": "mineweb_studio:block/mineweb_monitor_side"
+  },
+  "elements": [
+    {
+      "from": [1, 3, 3],
+      "to": [15, 15, 5],
+      "faces": {
+        "north": { "texture": "#front" },
+        "south": { "texture": "#back" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "up": { "texture": "#side" },
+        "down": { "texture": "#side" }
+      }
+    },
+    {
+      "from": [7, 1, 7],
+      "to": [9, 3, 9],
+      "faces": {
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "up": { "texture": "#side" },
+        "down": { "texture": "#side" }
+      }
+    },
+    {
+      "from": [5, 0, 6],
+      "to": [11, 1, 12],
+      "faces": {
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "up": { "texture": "#back" },
+        "down": { "texture": "#side" }
+      }
+    }
+  ]
+}
